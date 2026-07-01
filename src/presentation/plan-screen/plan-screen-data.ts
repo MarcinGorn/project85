@@ -41,7 +41,7 @@ export const planScreenData = {
   phases: [
     {
       id: "before-croatia",
-      title: "Before Croatia",
+      title: "Przed Chorwacją",
       timeframe: "Etap 1",
       goal: "Zbudować rytm, nie ambicję. Regularność, lekki tlen i mocniejsze nogi.",
       tone: "blue",
@@ -126,13 +126,13 @@ export const planScreenData = {
     },
     {
       id: "croatia",
-      title: "Croatia",
+      title: "Chorwacja",
       timeframe: "Etap 2",
       goal: "Utrzymać ruch bez napięcia. Urlop ma pomagać, nie testować dyscyplinę.",
       tone: "orange",
       stats: [
         { label: "Biegi", value: "2x" },
-        { label: "Ruch", value: "Daily" },
+        { label: "Ruch", value: "Codziennie" },
         { label: "Cel", value: "Lekko" }
       ],
       weeks: [
@@ -211,7 +211,7 @@ export const planScreenData = {
     },
     {
       id: "after-croatia",
-      title: "After Croatia",
+      title: "Po Chorwacji",
       timeframe: "Etap 3",
       goal: "Wejść w mocniejszy blok: 10 km, nogi, core i kondycja pod judo.",
       tone: "green",

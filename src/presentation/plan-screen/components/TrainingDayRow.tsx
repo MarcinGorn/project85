@@ -6,7 +6,7 @@ type TrainingDayRowProps = {
 
 export function TrainingDayRow({ day }: TrainingDayRowProps) {
   return (
-    <article className="grid grid-cols-[3.25rem_1fr] gap-4 rounded-xl border border-white/8 bg-black/20 p-4">
+    <article className="grid grid-cols-[3.25rem_1fr] gap-4 rounded-xl border border-white/[0.08] bg-black/20 p-4">
       <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-sm font-bold text-zinc-950">
         {day.day}
       </div>
