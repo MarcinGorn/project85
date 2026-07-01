@@ -1,10 +1,5 @@
-import { PageHeader } from "@/presentation/components/ui/PageHeader";
-import { Surface } from "@/presentation/components/ui/Surface";
+import { PlanScreen } from "@/presentation/plan-screen/PlanScreen";
 
 export function PlanPage() {
-  return (
-    <Surface>
-      <PageHeader title="Plan" description="Skeleton screen for the weekly training plan." />
-    </Surface>
-  );
+  return <PlanScreen />;
 }
