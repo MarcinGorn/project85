@@ -17,7 +17,7 @@ export function HabitsSection({ habits }: HabitsSectionProps) {
       <SectionHeader
         eyebrow="Habits"
         title={`${completed}/${habits.length} complete`}
-        trailing={<StatusPill>Daily</StatusPill>}
+        trailing={<StatusPill>Codziennie</StatusPill>}
       />
 
       <div className="mt-6 grid grid-cols-2 gap-3">
