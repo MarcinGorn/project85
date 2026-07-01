@@ -1,13 +1,5 @@
-import { PageHeader } from "@/presentation/components/ui/PageHeader";
-import { Surface } from "@/presentation/components/ui/Surface";
+import { TodayDashboard } from "@/presentation/today-dashboard/TodayDashboard";
 
 export function TodayPage() {
-  return (
-    <Surface>
-      <PageHeader
-        title="Today"
-        description="Skeleton screen for the daily training recommendation."
-      />
-    </Surface>
-  );
+  return <TodayDashboard />;
 }

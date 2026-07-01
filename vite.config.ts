@@ -3,6 +3,7 @@ import { defineConfig } from "vite";
 import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
+  base: "/project85/",
   plugins: [
     react(),
     VitePWA({
@@ -15,10 +16,11 @@ export default defineConfig({
         theme_color: "#050507",
         background_color: "#050507",
         display: "standalone",
-        start_url: "/",
+        start_url: "/project85/",
+        scope: "/project85/",
         icons: [
           {
-            src: "/icon.svg",
+            src: "/project85/icon.svg",
             sizes: "any",
             type: "image/svg+xml",
             purpose: "any maskable"
