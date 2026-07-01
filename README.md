@@ -1,41 +1,41 @@
-# Project 85 PWA
+# Project 85
 
-Prosta aplikacja treningowa działająca jako PWA.
+Personal offline fitness PWA built with React, TypeScript, Vite, TailwindCSS, React Router, Dexie, and Recharts.
 
-## Jak uruchomić lokalnie
+## Development
 
-Najprościej:
+Install dependencies:
 
 ```bash
-python3 -m http.server 8080
+npm install
 ```
 
-Wejdź w przeglądarce:
-http://localhost:8080
+Run locally:
 
-## Jak dodać do iPhone
+```bash
+npm run dev
+```
 
-1. Wrzuć folder na hosting, GitHub Pages, Netlify albo Vercel.
-2. Otwórz stronę w Safari na iPhonie.
-3. Udostępnij -> Dodaj do ekranu początkowego.
+Build:
 
-## Co jest w środku
+```bash
+npm run build
+```
 
-- plan przed Chorwacją
-- plan na Chorwację
-- plan po Chorwacji
-- odhaczanie treningów
-- pomiary wagi, pasa, tętna, planka
-- opisy ćwiczeń z taśmami
-- notatki
-- offline cache przez service worker
+Preview production build:
 
-## Dalszy rozwój przez Codex/Claude
+```bash
+npm run preview
+```
 
-Pomysły:
-- wykres wagi i pasa
-- eksport/import danych JSON
-- edycja planu z poziomu UI
-- timer interwałów
-- przypomnienia
-- zdjęcia/ilustracje ćwiczeń
+## Architecture
+
+The project follows a Clean Architecture-inspired structure:
+
+- `src/domain`: entities and repository contracts.
+- `src/application`: use cases and application services.
+- `src/infrastructure`: browser, PWA, and IndexedDB/Dexie implementations.
+- `src/presentation`: React pages, components, layout, routes, and styles.
+- `src/shared`: cross-cutting utilities and constants.
+
+The app is local-first, offline-capable, and has no backend or authentication.

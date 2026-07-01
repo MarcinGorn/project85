@@ -1,77 +1,15 @@
 <!doctype html>
-<html lang="pl">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#111827" />
-  <title>Project 85</title>
-  <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header class="top">
-    <div>
-      <h1>Project 85</h1>
-      <p>bieganie • judo • taśmy • mobilność</p>
-    </div>
-    <button id="resetBtn" class="ghost">Reset</button>
-  </header>
-
-  <main>
-    <section class="card hero">
-      <h2>Dzisiejszy trening</h2>
-      <p id="todayLabel"></p>
-      <div id="todayWorkout" class="workout"></div>
-      <button id="completeToday" class="primary">Odhacz dzisiaj</button>
-    </section>
-
-    <nav class="tabs">
-      <button class="tab active" data-view="plan">Plan</button>
-      <button class="tab" data-view="progress">Postępy</button>
-      <button class="tab" data-view="exercises">Ćwiczenia</button>
-      <button class="tab" data-view="notes">Notatki</button>
-    </nav>
-
-    <section id="plan" class="view active">
-      <div class="card">
-        <h2>Etapy</h2>
-        <select id="phaseSelect">
-          <option value="pre">Przed Chorwacją</option>
-          <option value="croatia">Chorwacja</option>
-          <option value="after">Po Chorwacji: ogień</option>
-        </select>
-      </div>
-      <div id="planList"></div>
-    </section>
-
-    <section id="progress" class="view">
-      <div class="card">
-        <h2>Pomiar tygodniowy</h2>
-        <label>Waga (kg)<input id="weight" type="number" step="0.1" placeholder="95.0"></label>
-        <label>Pas (cm)<input id="waist" type="number" step="0.5" placeholder="np. 104"></label>
-        <label>Tętno spoczynkowe<input id="hr" type="number" placeholder="np. 62"></label>
-        <label>Plank (sek)<input id="plank" type="number" placeholder="np. 60"></label>
-        <button id="saveProgress" class="primary">Zapisz pomiar</button>
-      </div>
-      <div class="card">
-        <h2>Historia</h2>
-        <div id="progressList"></div>
-      </div>
-    </section>
-
-    <section id="exercises" class="view">
-      <div id="exerciseList"></div>
-    </section>
-
-    <section id="notes" class="view">
-      <div class="card">
-        <h2>Notatki</h2>
-        <textarea id="notesBox" placeholder="Jak poszło? Energia 1-10, ból, sen, judo..."></textarea>
-        <button id="saveNotes" class="primary">Zapisz notatki</button>
-      </div>
-    </section>
-  </main>
-
-  <script src="app.js"></script>
-</body>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#050507" />
+    <meta name="description" content="Project 85 personal offline fitness PWA" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <title>Project 85</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
